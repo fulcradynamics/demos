@@ -80,12 +80,12 @@ Local connection using `uvx`:
 
 ## MCP tools and tips
 
-Start with discovery tools to see what the user has: `get_user_info`, `get_data_catalog`, `annotations_catalog`, `list_files`, and `get_data_updates` (what changed since you last looked). Then read and write with the specific tools:
+Start with discovery tools to see what the user has: `get_user_info`, `get_data_catalog` (which includes the user's annotations), `list_files`, and `get_data_updates` (what changed since you last looked). Then read and write with the specific tools:
 
 - **Files**: `list_files`, `read_file`, `write_file`, `delete_file`, `restore_file`
 - **Records and custom data types**: `get_records`, `record_data`, `create_data_type`, `archive_data_type`, `restore_data_type`
 - **Sharing and groups**: `create_share`, `list_shares`, `get_groups`, `create_group`, `join_group`
-- **Collected data**: `get_time_series`, `get_location_at_time`, `get_location_time_series`, `get_calendars`, `get_calendar_events`, `get_sleep`, `get_workouts`
+- **Collected data**: `get_time_series`, `get_location`, `get_calendar_events`, `get_sleep`, `get_workouts`
 
 All time parameters must include time zones (ISO 8601 format). Always translate result timestamps to the user's local time zone when known.
 
@@ -148,7 +148,7 @@ Ready-to-run demo notebooks are in this repository, the [Fulcra demos repository
 ## Support
 
 - **Email:** support@fulcradynamics.com
-- **Discord:** [Context Social Discord](https://discord.gg/fulcra)
+- **Discord:** [Context Social Discord](https://discord.com/invite/aunahVEnPU)
 - **GitHub:** [github.com/fulcradynamics](https://github.com/fulcradynamics)
 - **Live Web Chat:** Available on fulcradynamics.com
 
